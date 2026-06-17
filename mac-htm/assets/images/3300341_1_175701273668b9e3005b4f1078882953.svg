@@ -1,0 +1,42 @@
+<svg width="847" height="316" viewBox="0 0 847 316" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2034_1025)">
+<mask id="path-3-inside-1_2034_1025" fill="white">
+<path d="M0 0H295V79H0V0Z"/>
+</mask>
+<path d="M0 0H295V79H0V0Z" fill="#1C0202"/>
+<path d="M295 79V78H0V79V80H295V79Z" fill="white" fill-opacity="0.15" mask="url(#path-3-inside-1_2034_1025)"/>
+<mask id="path-5-inside-2_2034_1025" fill="white">
+<path d="M0 79H295V158H0V79Z"/>
+</mask>
+<path d="M0 79H295V158H0V79Z" fill="#1C0202"/>
+<path d="M295 158V157H0V158V159H295V158Z" fill="white" fill-opacity="0.15" mask="url(#path-5-inside-2_2034_1025)"/>
+<mask id="path-7-inside-3_2034_1025" fill="white">
+<path d="M0 158H295V237H0V158Z"/>
+</mask>
+<path d="M0 158H295V237H0V158Z" fill="#1C0202"/>
+<path d="M295 237V236H0V237V238H295V237Z" fill="white" fill-opacity="0.15" mask="url(#path-7-inside-3_2034_1025)"/>
+<rect width="295" height="79" transform="translate(0 237)" fill="#1C0202"/>
+<mask id="path-9-inside-4_2034_1025" fill="white">
+<path d="M295 0H847V79H295V0Z"/>
+</mask>
+<path d="M847 79V78H295V79V80H847V79Z" fill="white" fill-opacity="0.15" mask="url(#path-9-inside-4_2034_1025)"/>
+<mask id="path-11-inside-5_2034_1025" fill="white">
+<path d="M295 79H847V158H295V79Z"/>
+</mask>
+<path d="M847 158V157H295V158V159H847V158Z" fill="white" fill-opacity="0.15" mask="url(#path-11-inside-5_2034_1025)"/>
+<mask id="path-13-inside-6_2034_1025" fill="white">
+<path d="M295 158H847V237H295V158Z"/>
+</mask>
+<path d="M847 237V236H295V237V238H847V237Z" fill="white" fill-opacity="0.15" mask="url(#path-13-inside-6_2034_1025)"/>
+<mask id="path-15-inside-7_2034_1025" fill="white">
+<path d="M295 237H847V316H295V237Z"/>
+</mask>
+<path d="M847 316V315H295V316V317H847V316Z" fill="white" fill-opacity="0.15" mask="url(#path-15-inside-7_2034_1025)"/>
+</g>
+<rect x="0.5" y="0.5" width="846" height="315" rx="29.5" stroke="white" stroke-opacity="0.15"/>
+<defs>
+<clipPath id="clip0_2034_1025">
+<rect width="847" height="316" rx="30" fill="white"/>
+</clipPath>
+</defs>
+</svg>
