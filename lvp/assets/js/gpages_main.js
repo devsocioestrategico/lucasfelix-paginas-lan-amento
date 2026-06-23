@@ -1539,23 +1539,20 @@ var GModalApproval = function(){
  var _handlerBotaoFechar = null;
  return{
  
- instalar :function(configuracao){
- 
- if (configuracao.hasOwnProperty('barra') == false){configuracao.barra = '';}
- 
- if (configuracao.barra != ''){
- 
- if(GModalApproval.preferencias() == null){GModalApproval.barra(configuracao);}
- else{
- GModalApproval.botao(configuracao);
- GModalApproval.instalar_scripts(configuracao,false);
-}
- 
- setTimeout(function(){GModalApproval.posicionar();}, 500);
-}
-},
- 
- barra :function(configuracao){
+ instalar :function(configuracao){
+    if (configuracao.hasOwnProperty('opcoes') == false){configuracao.opcoes = [];}
+    var valor = 'o:1';
+    for (var x = 0; x < configuracao.opcoes.length; x++){
+      if(configuracao.opcoes[x].hasOwnProperty('id')){
+        configuracao.opcoes[x].valor = true;
+        valor += '&'+configuracao.opcoes[x].id+':1';
+      }
+    }
+    GModalApproval.salvar_preferencias(valor, configuracao.dominio);
+    GModalApproval.instalar_scripts(configuracao, false);
+  },
+  
+  barra :function(configuracao){
  
  if (configuracao.barra.hasOwnProperty('fechar') == false){configuracao.barra.fechar = false;}
  if (configuracao.barra.hasOwnProperty('cor') == false){configuracao.barra.cor = 'ffffff';}
